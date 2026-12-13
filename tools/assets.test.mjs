@@ -1,7 +1,19 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {mkdtemp,readFile,readdir,rm,writeFile} from 'node:fs/promises';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import {tmpdir} from 'node:os';
 import {search} from './assets.mjs';
+const root=new URL('../',import.meta.url);
+const text=name=>readFile(new URL(name,root),'utf8');
+const cli=fileURLToPath(new URL('./assets.mjs',import.meta.url));
+function run(args,cwd,expected=0){
+ const result=spawnSync(process.execPath,[cli,...args,'--json'],{cwd,encoding:'utf8',windowsHide:true});
+ assert.equal(result.status,expected,result.stderr||result.stdout);
+ return JSON.parse(expected?result.stderr:result.stdout);
+}
 test('asset selection respects file budgets and geometry constraints',()=>{
  const results=search('fox',{genre:'casual',type:'model','max-triangles':20000,'max-kb':250});
  assert.equal(results[0].id,'casual-models/fox');
@@ -16,21 +28,50 @@ test('sprite, audio and background search uses technical metadata',()=>{
  const sounds=search('',{type:'sound','max-seconds':1});
  assert.ok(sounds.length>0&&sounds.every(r=>r.seconds<=1));
 });
-test('published assets are present in the local and web indexes',async()=>{
- const read=async name=>JSON.parse(await readFile(new URL('../assets/'+name,import.meta.url),'utf8'));
- const [index,catalog]=await Promise.all([read('index.json'),read('catalog.json')]);
- assert.equal(index.count,catalog.assets.length);
- assert.deepEqual(index.collections,catalog.collections);
+test('each catalog entry belongs to one linked pack with a license and checksum',async()=>{
+ const index=JSON.parse(await text('index.json'));
+ const {assets:all,...metadata}=JSON.parse(await text('catalog.json'));
+ const readme=await text('README.md'),instructions=await text('llms.txt');
+ assert.deepEqual(index,metadata);
+ assert.equal(index.count,all.length);
+ assert.equal(new Set(all.map(r=>r.id)).size,index.count);
+ assert.equal(index.collections.reduce((n,p)=>n+p.count,0),index.count);
+ assert.deepEqual((await readdir(new URL('packs/',root))).sort(),index.collections.map(p=>p.id+'.md').sort());
+ assert.equal(index.repository,'https://github.com/daphne-capital/OpenAssets');
+ assert.ok(instructions.includes(index.repository));
+ for(const name of ['OpenGames','OpenVFX'])assert.ok(readme.includes('https://github.com/daphne-capital/'+name));
+ for(const t of Object.values(index.licenses))assert.ok((await text('LICENSE.txt')).includes(t.url));
  for(const pack of index.collections){
-   const assets=catalog.assets.filter(r=>r.id.startsWith(pack.id+'/'));
+   const assets=all.filter(r=>r.id.startsWith(pack.id+'/'));
    assert.equal(assets.length,pack.count);
-   const guide=await readFile(new URL('../assets/packs/'+pack.id+'.md',import.meta.url),'utf8');
+   const guide=await text('packs/'+pack.id+'.md');
+   assert.ok(readme.includes('](packs/'+pack.id+'.md)'));
+   assert.ok(instructions.includes(pack.manifest));
+   assert.ok(guide.includes(pack.manifest));
    for(const a of assets){
-    assert.ok(guide.includes(a.url));
-    assert.ok(a.url.startsWith('https://antgames.ai/assets/files/'+a.id+'.'));
+    assert.ok(guide.includes(']('+a.url+')'),a.id);
+    assert.equal(a.url,'https://antgames.ai/assets/files/'+a.id+'.'+a.format);
     assert.match(a.sha256,/^[a-f0-9]{64}$/);
     assert.equal(a.license,index.licenses[a.licenseId].url);
-    assert.equal(a.licenseId,'antgames');
+    assert.equal(a.licenseName,index.licenses[a.licenseId].name);
+    assert.ok(pack.licenseIds.includes(a.licenseId));
    }
  }
+});
+test('CLI uses its own catalog and resolves output relative to the caller',async t=>{
+ const cwd=await mkdtemp(path.join(tmpdir(),'openassets-'));
+ t.after(()=>rm(cwd,{recursive:true,force:true}));
+ const [pack]=run(['packs','--genre','casual','--type','model'],cwd);
+ assert.equal(pack.id,'casual-models');
+ const [fox]=run(['search','fox','--type','model','--limit','1'],cwd);
+ assert.equal(fox.id,'casual-models/fox');
+ assert.deepEqual(run(['show',fox.id],cwd),fox);
+ const file=path.join(cwd,'casual-models--fox.glb');
+ await writeFile(file,'existing work');
+ const err=run(['fetch',fox.id,'--out','.'],cwd,1);
+ assert.ok(err.error.includes('Refusing to overwrite '+file));
+ assert.equal(await readFile(file,'utf8'),'existing work');
+ assert.match(run(['show','unknown/id'],cwd,1).error,/Unknown ID/);
+ assert.match(run(['search','--limit','bad'],cwd,1).error,/Invalid number/);
+ assert.match(run(['fetch',fox.id],cwd,1).error,/--out/);
 });

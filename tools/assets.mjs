@@ -4,9 +4,8 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-const home='https://antgames.ai/assets/';
-const catalog=JSON.parse(await fs.readFile(new URL('../assets/catalog.json',import.meta.url),'utf8'));
-const help=`OpenGames asset library
+const catalog=JSON.parse(await fs.readFile(new URL('../catalog.json',import.meta.url),'utf8'));
+const help=`OpenAssets · Ant Games art, models and audio
 
 node tools/assets.mjs packs [--genre fantasy] [--type sprite] [--json]
 node tools/assets.mjs search [words] [--genre sci-fi] [--type model] [--limit 10] [--json]
@@ -16,9 +15,8 @@ node tools/assets.mjs fetch <pack/item> [...] --out <directory> [--json]
 Search filters include --format glb, --max-kb 500, --max-triangles 20000,
 --min-width 1024, --transparent, --no-draco, --max-seconds 2.
 Run packs to see available genre and type pairs. Search works offline.
-Every file is free for personal and commercial projects, credit optional.
-Every file is an Ant Games original (licenseId antgames): no standalone
-repackaging, redistribution or resale (https://antgames.ai/assets/license.txt).`;
+For download terms see LICENSE.txt and each record's license URL.
+https://github.com/daphne-capital/OpenAssets`;
 const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const match=(a,b)=>norm(a).replaceAll(' ','')===norm(b).replaceAll(' ','');
 function parse(argv){
@@ -65,7 +63,8 @@ const digest=b=>createHash('sha256').update(b).digest('hex');
 // One file at a time: the library has no archives.
 async function getFile(row,dir){
  const url=row.url, size=row.bytes, expected=row.sha256;
- if(!/^https:\/\/antgames\.ai\/assets\/files\/[a-z0-9-]+\/[a-z0-9-]+\.(?:glb|png|webp|jpg|mp3|wav|ogg|hdr)$/.test(url))throw Error('Invalid asset address');
+ if(!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(row.id)||!/^(glb|png|webp|jpg|mp3|wav|ogg|hdr)$/.test(row.format)||
+    url!=='https://antgames.ai/assets/files/'+row.id+'.'+row.format)throw Error('Invalid asset address');
  const dest=path.resolve(dir,row.id.split('/')[0]+'--'+path.basename(url));
  const details={id:row.id,path:dest,bytes:size,sha256:expected,licenseId:row.licenseId,license:row.license};
  let data;
@@ -82,7 +81,7 @@ async function getFile(row,dir){
  await fs.writeFile(dest,data,{flag:'wx'});
  return {...details,status:'downloaded'};
 }
-async function main([cmd,...args]){
+export async function main([cmd,...args]){
  if(!cmd||cmd==='help'||cmd==='--help'){console.log(help);return}
  const {rest,flags:f}=parse(args);
  const print=(list,fmt)=>console.log(f.json?JSON.stringify(list):list.map(fmt).join('\n')||'No matches.');
