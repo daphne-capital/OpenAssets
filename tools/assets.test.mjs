@@ -34,6 +34,11 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  const {assets:all,...metadata}=JSON.parse(await text('catalog.json'));
  const readme=await text('README.md'),instructions=await text('llms.txt');
  assert.deepEqual(index,metadata);
+ const base='https://openassets.antgames.ai/';
+ assert.equal(index.library,base);
+ assert.equal(index.catalog,base+'catalog.json');
+ assert.equal(index.instructions,base+'llms.txt');
+ assert.equal(JSON.parse(await text('package.json')).homepage,base);
  assert.equal(index.count,all.length);
  assert.equal(new Set(all.map(r=>r.id)).size,index.count);
  assert.equal(index.collections.reduce((n,p)=>n+p.count,0),index.count);
@@ -51,8 +56,11 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  for(const right of ['personalUse','commercialUse','modification','standaloneRedistribution','standaloneResale'])assert.equal(terms[right],true);
  for(const doc of [license,notice,readme,instructions])assert.ok(doc.includes('CC0 1.0 Universal'));
  assert.ok(notice.includes(terms.legalcode));
+ assert.ok(notice.includes(base+'license.txt'));
  assert.ok(readme.includes('](NOTICE.txt)')&&readme.includes('](tools/LICENSE)'));
  for(const pack of index.collections){
+   assert.equal(pack.url,base+pack.id+'/');
+   assert.equal(pack.manifest,pack.url+'index.json');
    const assets=all.filter(r=>r.id.startsWith(pack.id+'/'));
    assert.equal(assets.length,pack.count);
    const guide=await text('packs/'+pack.id+'.md');
@@ -63,7 +71,9 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
    assert.ok(guide.includes(pack.manifest));
    for(const a of assets){
     assert.ok(guide.includes(']('+a.url+')'),a.id);
-    assert.equal(a.url,'https://antgames.ai/assets/files/'+a.id+'.'+a.format);
+    assert.equal(a.url,base+'files/'+a.id+'.'+a.format);
+    assert.equal(a.page,pack.url+'#'+a.id.split('/')[1]);
+    if(a.preview&&a.preview!==a.url)assert.equal(a.preview,base+'previews/'+a.id+'.webp');
     assert.match(a.sha256,/^[a-f0-9]{64}$/);
     assert.equal(a.license,index.licenses[a.licenseId].url);
     assert.equal(a.licenseName,index.licenses[a.licenseId].name);

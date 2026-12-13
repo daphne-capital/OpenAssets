@@ -65,7 +65,7 @@ const digest=b=>createHash('sha256').update(b).digest('hex');
 async function getFile(row,dir){
  const url=row.url, size=row.bytes, expected=row.sha256;
  if(!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(row.id)||!/^(glb|png|webp|jpg|mp3|wav|ogg|hdr)$/.test(row.format)||
-    url!=='https://antgames.ai/assets/files/'+row.id+'.'+row.format)throw Error('Invalid asset address');
+    url!=='https://openassets.antgames.ai/files/'+row.id+'.'+row.format)throw Error('Invalid asset address');
  const dest=path.resolve(dir,row.id.split('/')[0]+'--'+path.basename(url));
  const terms=catalog.licenses[row.licenseId];
  const details={id:row.id,path:dest,bytes:size,sha256:expected,licenseId:row.licenseId,license:row.license,licenseName:terms.name,legalcode:terms.legalcode};

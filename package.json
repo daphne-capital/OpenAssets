@@ -3,7 +3,7 @@
   "private": true,
   "description": "Search CC0 game art, 3D models and audio offline and fetch individual files with SHA-256 verification.",
   "type": "module",
-  "homepage": "https://antgames.ai/assets/",
+  "homepage": "https://openassets.antgames.ai/",
   "repository": "https://github.com/daphne-capital/OpenAssets.git",
   "engines": { "node": ">=22" },
   "scripts": {

@@ -1,6 +1,6 @@
 <!-- Generated from the Ant Games asset catalog. -->
 
-[OpenAssets](../README.md) · [Browse and preview](https://antgames.ai/assets/horror-music/) · [JSON manifest](https://antgames.ai/assets/horror-music/index.json)
+[OpenAssets](../README.md) · [Browse and preview](https://openassets.antgames.ai/horror-music/) · [JSON manifest](https://openassets.antgames.ai/horror-music/index.json)
 
 # Horror music
 
@@ -14,6 +14,6 @@ node tools/assets.mjs fetch horror-music/heavy-storm-cello --out my-game/assets
 
 | File | Description | Format | ID |
 | --- | --- | --- | --- |
-| [Heavy storm cello](https://antgames.ai/assets/files/horror-music/heavy-storm-cello.wav) | A heavy, dark piece with deep sustained cello, low bass clarinet and slow marimba drops, for storms. | WAV · 0:46 · 8.8 MB | `horror-music/heavy-storm-cello` |
+| [Heavy storm cello](https://openassets.antgames.ai/files/horror-music/heavy-storm-cello.wav) | A heavy, dark piece with deep sustained cello, low bass clarinet and slow marimba drops, for storms. | WAV · 0:46 · 8.8 MB | `horror-music/heavy-storm-cello` |
 
 [CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

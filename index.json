@@ -17,9 +17,9 @@
       "standaloneResale": true
     }
   },
-  "library": "https://antgames.ai/assets/",
-  "catalog": "https://antgames.ai/assets/catalog.json",
-  "instructions": "https://antgames.ai/assets/llms.txt",
+  "library": "https://openassets.antgames.ai/",
+  "catalog": "https://openassets.antgames.ai/catalog.json",
+  "instructions": "https://openassets.antgames.ai/llms.txt",
   "repository": "https://github.com/daphne-capital/OpenAssets",
   "collections": [
     {
@@ -29,8 +29,8 @@
       "category": "Backgrounds",
       "type": "background",
       "description": "Planetary horizons, glowing nebulae, hangar interiors and cities above the clouds. Includes wide skies and 4K scenery.",
-      "url": "https://antgames.ai/assets/sci-fi-backgrounds/",
-      "manifest": "https://antgames.ai/assets/sci-fi-backgrounds/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-backgrounds/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-backgrounds/index.json",
       "count": 42,
       "games": [
         "laser-sword-arena",
@@ -56,8 +56,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "Painted beasts, monsters, knights and wanderers cut out on transparent backgrounds for side-view scenes and encounters.",
-      "url": "https://antgames.ai/assets/fantasy-sprites/",
-      "manifest": "https://antgames.ai/assets/fantasy-sprites/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-sprites/",
+      "manifest": "https://openassets.antgames.ai/fantasy-sprites/index.json",
       "count": 46,
       "games": [
         "lantern-miles",
@@ -77,8 +77,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Miniature animals, food, flowers, props and terrain tiles with a painted toy finish. Most of the textured GLBs use Draco compression.",
-      "url": "https://antgames.ai/assets/casual-models/",
-      "manifest": "https://antgames.ai/assets/casual-models/index.json",
+      "url": "https://openassets.antgames.ai/casual-models/",
+      "manifest": "https://openassets.antgames.ai/casual-models/index.json",
       "count": 111,
       "games": [
         "wondersky-school"
@@ -97,8 +97,8 @@
       "category": "Portraits",
       "type": "portrait",
       "description": "Character portraits with neon accents and cinematic lighting for avatars, party rosters and dialogue.",
-      "url": "https://antgames.ai/assets/sci-fi-portraits/",
-      "manifest": "https://antgames.ai/assets/sci-fi-portraits/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-portraits/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-portraits/index.json",
       "count": 11,
       "games": [
         "laser-sword-arena"
@@ -119,8 +119,8 @@
       "category": "Backgrounds",
       "type": "background",
       "description": "Painted skies, misty ridges, sunken waters and floating islands, with a transparent mountain range for a separate parallax layer.",
-      "url": "https://antgames.ai/assets/adventure-backgrounds/",
-      "manifest": "https://antgames.ai/assets/adventure-backgrounds/index.json",
+      "url": "https://openassets.antgames.ai/adventure-backgrounds/",
+      "manifest": "https://openassets.antgames.ai/adventure-backgrounds/index.json",
       "count": 14,
       "games": [
         "scarecrow-smasher",
@@ -145,8 +145,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Glass potions, provisions and ornate equipment on dark painted backgrounds for an RPG inventory.",
-      "url": "https://antgames.ai/assets/fantasy-icons/",
-      "manifest": "https://antgames.ai/assets/fantasy-icons/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-icons/",
+      "manifest": "https://openassets.antgames.ai/fantasy-icons/index.json",
       "count": 57,
       "games": [
         "lantern-miles",
@@ -166,8 +166,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Spacecraft, armoured fighters, energy weapons and power cells with luminous accents. Each static GLB works as a standalone model.",
-      "url": "https://antgames.ai/assets/sci-fi-models/",
-      "manifest": "https://antgames.ai/assets/sci-fi-models/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-models/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-models/index.json",
       "count": 20,
       "games": [
         "apogee-keep",
@@ -189,8 +189,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Glossy cutouts of food, toys, tools and collectibles with transparent backgrounds for menus and reward screens.",
-      "url": "https://antgames.ai/assets/casual-icons/",
-      "manifest": "https://antgames.ai/assets/casual-icons/index.json",
+      "url": "https://openassets.antgames.ai/casual-icons/",
+      "manifest": "https://openassets.antgames.ai/casual-icons/index.json",
       "count": 281,
       "games": [
         "wondersky-school"
@@ -209,8 +209,8 @@
       "category": "Music",
       "type": "music",
       "description": "Instrumental exploration themes for canyons, wetlands, woodlands and changing weather.",
-      "url": "https://antgames.ai/assets/adventure-music/",
-      "manifest": "https://antgames.ai/assets/adventure-music/index.json",
+      "url": "https://openassets.antgames.ai/adventure-music/",
+      "manifest": "https://openassets.antgames.ai/adventure-music/index.json",
       "count": 12,
       "games": [
         "scentwright",
@@ -231,8 +231,8 @@
       "category": "Backgrounds",
       "type": "background",
       "description": "Moonlit castles, ruined sky cities, storm-lit spires and woodland paths with an open foreground for side-view scenes.",
-      "url": "https://antgames.ai/assets/fantasy-backgrounds/",
-      "manifest": "https://antgames.ai/assets/fantasy-backgrounds/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-backgrounds/",
+      "manifest": "https://openassets.antgames.ai/fantasy-backgrounds/index.json",
       "count": 13,
       "games": [
         "lantern-miles",
@@ -254,8 +254,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Isometric power, repair and command buildings with transparent edges for a futuristic base or tech tree.",
-      "url": "https://antgames.ai/assets/strategy-icons/",
-      "manifest": "https://antgames.ai/assets/strategy-icons/index.json",
+      "url": "https://openassets.antgames.ai/strategy-icons/",
+      "manifest": "https://openassets.antgames.ai/strategy-icons/index.json",
       "count": 12,
       "games": [
         "warship-workshop"
@@ -274,8 +274,8 @@
       "category": "Portraits",
       "type": "portrait",
       "description": "Friendly animal faces and cheerful children on transparent backgrounds for profile pickers, stickers and player markers.",
-      "url": "https://antgames.ai/assets/casual-portraits/",
-      "manifest": "https://antgames.ai/assets/casual-portraits/index.json",
+      "url": "https://openassets.antgames.ai/casual-portraits/",
+      "manifest": "https://openassets.antgames.ai/casual-portraits/index.json",
       "count": 12,
       "games": [
         "wondersky-school"
@@ -294,8 +294,8 @@
       "category": "Textures",
       "type": "texture",
       "description": "Planet surfaces, swirling clouds, rock, scrap and hull plating in wide texture maps for spherical worlds and hard surfaces.",
-      "url": "https://antgames.ai/assets/sci-fi-textures/",
-      "manifest": "https://antgames.ai/assets/sci-fi-textures/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-textures/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-textures/index.json",
       "count": 15,
       "games": [
         "orbit-wing",
@@ -319,8 +319,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "Six detailed mutant silhouettes on transparent backgrounds for survival encounters and character cards.",
-      "url": "https://antgames.ai/assets/horror-sprites/",
-      "manifest": "https://antgames.ai/assets/horror-sprites/index.json",
+      "url": "https://openassets.antgames.ai/horror-sprites/",
+      "manifest": "https://openassets.antgames.ai/horror-sprites/index.json",
       "count": 6,
       "games": [
         "biofuel-bastion"
@@ -339,8 +339,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Polished steel, crystal and graphite equipment cutouts for futuristic inventories.",
-      "url": "https://antgames.ai/assets/sci-fi-icons/",
-      "manifest": "https://antgames.ai/assets/sci-fi-icons/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-icons/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-icons/index.json",
       "count": 28,
       "games": [
         "laser-sword-arena",
@@ -361,8 +361,8 @@
       "category": "Music",
       "type": "music",
       "description": "Acoustic chamber themes for planning, construction and a successful finish.",
-      "url": "https://antgames.ai/assets/simulation-music/",
-      "manifest": "https://antgames.ai/assets/simulation-music/index.json",
+      "url": "https://openassets.antgames.ai/simulation-music/",
+      "manifest": "https://openassets.antgames.ai/simulation-music/index.json",
       "count": 8,
       "games": [
         "bridge-stress-test"
@@ -382,8 +382,8 @@
       "category": "Music",
       "type": "music",
       "description": "Cheerful instrumental themes for cozy villages, matching puzzles and celebrations.",
-      "url": "https://antgames.ai/assets/casual-music/",
-      "manifest": "https://antgames.ai/assets/casual-music/index.json",
+      "url": "https://openassets.antgames.ai/casual-music/",
+      "manifest": "https://openassets.antgames.ai/casual-music/index.json",
       "count": 15,
       "games": [
         "scentwright",
@@ -405,8 +405,8 @@
       "category": "Sound effects",
       "type": "sound",
       "description": "Short stereo cues for combos, milestones, power-ups and menu feedback.",
-      "url": "https://antgames.ai/assets/arcade-sounds/",
-      "manifest": "https://antgames.ai/assets/arcade-sounds/index.json",
+      "url": "https://openassets.antgames.ai/arcade-sounds/",
+      "manifest": "https://openassets.antgames.ai/arcade-sounds/index.json",
       "count": 15,
       "games": [
         "star-against-the-dark",
@@ -427,8 +427,8 @@
       "category": "Sound effects",
       "type": "sound",
       "description": "Mechanical stress, steam, bells and water effects for builders and transport scenes.",
-      "url": "https://antgames.ai/assets/simulation-sounds/",
-      "manifest": "https://antgames.ai/assets/simulation-sounds/index.json",
+      "url": "https://openassets.antgames.ai/simulation-sounds/",
+      "manifest": "https://openassets.antgames.ai/simulation-sounds/index.json",
       "count": 14,
       "games": [
         "bridge-stress-test"
@@ -447,8 +447,8 @@
       "category": "Sound effects",
       "type": "sound",
       "description": "Gate movements, water, creature calls and magical chimes for exploration.",
-      "url": "https://antgames.ai/assets/adventure-sounds/",
-      "manifest": "https://antgames.ai/assets/adventure-sounds/index.json",
+      "url": "https://openassets.antgames.ai/adventure-sounds/",
+      "manifest": "https://openassets.antgames.ai/adventure-sounds/index.json",
       "count": 15,
       "games": [
         "scentwright",
@@ -469,8 +469,8 @@
       "category": "Sound effects",
       "type": "sound",
       "description": "Energy surges, shield changes and encounter cues for an arcade or space scene.",
-      "url": "https://antgames.ai/assets/sci-fi-sounds/",
-      "manifest": "https://antgames.ai/assets/sci-fi-sounds/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-sounds/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-sounds/index.json",
       "count": 11,
       "games": [
         "star-against-the-dark"
@@ -489,8 +489,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "Isometric turrets, reactors, launchers and starship hulls cut out on transparent backgrounds for base builders and fleet battles.",
-      "url": "https://antgames.ai/assets/sci-fi-sprites/",
-      "manifest": "https://antgames.ai/assets/sci-fi-sprites/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-sprites/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-sprites/index.json",
       "count": 123,
       "games": [
         "warship-workshop",
@@ -513,8 +513,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "Glossy animals, toys, plants and dioramas cut out on transparent backgrounds, many with a white sticker border.",
-      "url": "https://antgames.ai/assets/casual-sprites/",
-      "manifest": "https://antgames.ai/assets/casual-sprites/index.json",
+      "url": "https://openassets.antgames.ai/casual-sprites/",
+      "manifest": "https://openassets.antgames.ai/casual-sprites/index.json",
       "count": 270,
       "games": [
         "wondersky-school"
@@ -533,8 +533,8 @@
       "category": "Backgrounds",
       "type": "background",
       "description": "Bright painted scenes for menus, puzzle boards and title screens.",
-      "url": "https://antgames.ai/assets/casual-backgrounds/",
-      "manifest": "https://antgames.ai/assets/casual-backgrounds/index.json",
+      "url": "https://openassets.antgames.ai/casual-backgrounds/",
+      "manifest": "https://openassets.antgames.ai/casual-backgrounds/index.json",
       "count": 2,
       "games": [
         "wondersky-school"
@@ -553,8 +553,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Compasses, maps, tents, ships and small travel scenes cut out on transparent backgrounds for quests and journey maps.",
-      "url": "https://antgames.ai/assets/adventure-icons/",
-      "manifest": "https://antgames.ai/assets/adventure-icons/index.json",
+      "url": "https://openassets.antgames.ai/adventure-icons/",
+      "manifest": "https://openassets.antgames.ai/adventure-icons/index.json",
       "count": 25,
       "games": [
         "wondersky-school"
@@ -573,8 +573,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "Rocks, arches and a climber cut out on transparent backgrounds for platform and exploration scenes.",
-      "url": "https://antgames.ai/assets/adventure-sprites/",
-      "manifest": "https://antgames.ai/assets/adventure-sprites/index.json",
+      "url": "https://openassets.antgames.ai/adventure-sprites/",
+      "manifest": "https://openassets.antgames.ai/adventure-sprites/index.json",
       "count": 3,
       "games": [
         "wondersky-school"
@@ -593,8 +593,8 @@
       "category": "Textures",
       "type": "texture",
       "description": "Square tiling ground textures for forest canopy, frozen stone, red earth, heather moor and snowy rock.",
-      "url": "https://antgames.ai/assets/adventure-textures/",
-      "manifest": "https://antgames.ai/assets/adventure-textures/index.json",
+      "url": "https://openassets.antgames.ai/adventure-textures/",
+      "manifest": "https://openassets.antgames.ai/adventure-textures/index.json",
       "count": 5,
       "games": [
         "lantern-miles"
@@ -613,8 +613,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Lantern posts, signposts, docks, bridges, boulders and floating island tiles for exploration scenes.",
-      "url": "https://antgames.ai/assets/adventure-models/",
-      "manifest": "https://antgames.ai/assets/adventure-models/index.json",
+      "url": "https://openassets.antgames.ai/adventure-models/",
+      "manifest": "https://openassets.antgames.ai/adventure-models/index.json",
       "count": 8,
       "games": [
         "wondersky-school"
@@ -633,8 +633,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Armoured knights and a carved stone column as textured static GLBs.",
-      "url": "https://antgames.ai/assets/fantasy-models/",
-      "manifest": "https://antgames.ai/assets/fantasy-models/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-models/",
+      "manifest": "https://openassets.antgames.ai/fantasy-models/index.json",
       "count": 4,
       "games": [
         "laser-sword-arena"
@@ -653,8 +653,8 @@
       "category": "Portraits",
       "type": "portrait",
       "description": "Painted duelists holding golden blades for character select and dialogue.",
-      "url": "https://antgames.ai/assets/fantasy-portraits/",
-      "manifest": "https://antgames.ai/assets/fantasy-portraits/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-portraits/",
+      "manifest": "https://openassets.antgames.ai/fantasy-portraits/index.json",
       "count": 2,
       "games": [
         "laser-sword-arena"
@@ -673,8 +673,8 @@
       "category": "Backgrounds",
       "type": "background",
       "description": "Industrial halls and city skylines for builders and management games.",
-      "url": "https://antgames.ai/assets/simulation-backgrounds/",
-      "manifest": "https://antgames.ai/assets/simulation-backgrounds/index.json",
+      "url": "https://openassets.antgames.ai/simulation-backgrounds/",
+      "manifest": "https://openassets.antgames.ai/simulation-backgrounds/index.json",
       "count": 2,
       "games": [
         "bridge-stress-test",
@@ -695,8 +695,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Garden beds, a greenhouse, fences, a watering can and a weather station for farming and building games.",
-      "url": "https://antgames.ai/assets/simulation-models/",
-      "manifest": "https://antgames.ai/assets/simulation-models/index.json",
+      "url": "https://openassets.antgames.ai/simulation-models/",
+      "manifest": "https://openassets.antgames.ai/simulation-models/index.json",
       "count": 6,
       "games": [
         "wondersky-school"
@@ -715,8 +715,8 @@
       "category": "Sprites",
       "type": "sprite",
       "description": "A rope-wrapped mooring post cut out on a transparent background for harbour scenes.",
-      "url": "https://antgames.ai/assets/simulation-sprites/",
-      "manifest": "https://antgames.ai/assets/simulation-sprites/index.json",
+      "url": "https://openassets.antgames.ai/simulation-sprites/",
+      "manifest": "https://openassets.antgames.ai/simulation-sprites/index.json",
       "count": 1,
       "games": [
         "wondersky-school"
@@ -735,8 +735,8 @@
       "category": "Icons",
       "type": "icon",
       "description": "Vehicles and farm tools cut out on transparent backgrounds for transport and farming menus.",
-      "url": "https://antgames.ai/assets/simulation-icons/",
-      "manifest": "https://antgames.ai/assets/simulation-icons/index.json",
+      "url": "https://openassets.antgames.ai/simulation-icons/",
+      "manifest": "https://openassets.antgames.ai/simulation-icons/index.json",
       "count": 5,
       "games": [
         "wondersky-school"
@@ -755,8 +755,8 @@
       "category": "3D models",
       "type": "model",
       "description": "Textured base buildings and power structures as static GLBs.",
-      "url": "https://antgames.ai/assets/strategy-models/",
-      "manifest": "https://antgames.ai/assets/strategy-models/index.json",
+      "url": "https://openassets.antgames.ai/strategy-models/",
+      "manifest": "https://openassets.antgames.ai/strategy-models/index.json",
       "count": 2,
       "games": [
         "apogee-keep"
@@ -775,8 +775,8 @@
       "category": "UI elements",
       "type": "ui",
       "description": "Bevelled metal header and button plates without text for futuristic menus.",
-      "url": "https://antgames.ai/assets/sci-fi-ui/",
-      "manifest": "https://antgames.ai/assets/sci-fi-ui/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-ui/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-ui/index.json",
       "count": 2,
       "games": [
         "warship-workshop"
@@ -795,8 +795,8 @@
       "category": "Music",
       "type": "music",
       "description": "Instrumental themes for arenas, shipyards, night cities and boss fights.",
-      "url": "https://antgames.ai/assets/sci-fi-music/",
-      "manifest": "https://antgames.ai/assets/sci-fi-music/index.json",
+      "url": "https://openassets.antgames.ai/sci-fi-music/",
+      "manifest": "https://openassets.antgames.ai/sci-fi-music/index.json",
       "count": 17,
       "games": [
         "laser-sword-arena",
@@ -818,8 +818,8 @@
       "category": "Music",
       "type": "music",
       "description": "Instrumental castle, fortress and forge themes for duels and title screens.",
-      "url": "https://antgames.ai/assets/fantasy-music/",
-      "manifest": "https://antgames.ai/assets/fantasy-music/index.json",
+      "url": "https://openassets.antgames.ai/fantasy-music/",
+      "manifest": "https://openassets.antgames.ai/fantasy-music/index.json",
       "count": 4,
       "games": [
         "apogee-keep"
@@ -838,8 +838,8 @@
       "category": "Music",
       "type": "music",
       "description": "Driving battle themes with heavy drums for desert and naval fights.",
-      "url": "https://antgames.ai/assets/strategy-music/",
-      "manifest": "https://antgames.ai/assets/strategy-music/index.json",
+      "url": "https://openassets.antgames.ai/strategy-music/",
+      "manifest": "https://openassets.antgames.ai/strategy-music/index.json",
       "count": 2,
       "games": [
         "heliograph",
@@ -859,8 +859,8 @@
       "category": "Music",
       "type": "music",
       "description": "A heavy storm theme with deep cello, low bass clarinet and slow marimba.",
-      "url": "https://antgames.ai/assets/horror-music/",
-      "manifest": "https://antgames.ai/assets/horror-music/index.json",
+      "url": "https://openassets.antgames.ai/horror-music/",
+      "manifest": "https://openassets.antgames.ai/horror-music/index.json",
       "count": 1,
       "games": [
         "scentwright"
