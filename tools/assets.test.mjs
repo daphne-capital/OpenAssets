@@ -45,6 +45,8 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  assert.deepEqual(Object.keys(index.licenses),['cc0-1.0']);
  const terms=index.licenses['cc0-1.0'];
  assert.equal(terms.spdx,'CC0-1.0');
+ assert.equal(terms.url,'https://creativecommons.org/publicdomain/zero/1.0/');
+ assert.equal(terms.notice,index.repository+'/blob/main/NOTICE.txt');
  assert.equal(terms.attributionRequired,false);
  for(const right of ['personalUse','commercialUse','modification','standaloneRedistribution','standaloneResale'])assert.equal(terms[right],true);
  for(const doc of [license,notice,readme,instructions])assert.ok(doc.includes('CC0 1.0 Universal'));
