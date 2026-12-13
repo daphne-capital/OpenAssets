@@ -81,6 +81,17 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
    }
  }
 });
+test('pack listings show the file count and the public manifest for each pack',async()=>{
+ const {collections}=JSON.parse(await text('index.json'));
+ const result=spawnSync(process.execPath,[cli,'packs'],{encoding:'utf8',windowsHide:true});
+ assert.equal(result.status,0,result.stderr);
+ const lines=result.stdout.trim().split(/\r?\n/);
+ assert.equal(lines.length,collections.length);
+ for(const {id,count,manifest} of collections){
+   const line=lines.find(s=>s.startsWith(id+' '));
+   assert.deepEqual(line?.trim().split(/\s+/).slice(-3),[String(count),count===1?'file':'files',manifest],id);
+ }
+});
 test('CLI uses its own catalog and resolves output relative to the caller',async t=>{
  const cwd=await mkdtemp(path.join(tmpdir(),'openassets-'));
  t.after(()=>rm(cwd,{recursive:true,force:true}));

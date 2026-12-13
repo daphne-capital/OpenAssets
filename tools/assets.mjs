@@ -88,7 +88,7 @@ export async function main([cmd,...args]){
  const {rest,flags:f}=parse(args);
  const print=(list,fmt)=>console.log(f.json?JSON.stringify(list):list.map(fmt).join('\n')||'No matches.');
  switch(cmd){
- case 'packs':return print(catalog.collections.filter(p=>facet(p,f)),p=>`${p.id}  ${p.genre} / ${p.category}  ${p.count} files  ${p.manifest}`);
+ case 'packs':return print(catalog.collections.filter(p=>facet(p,f)),p=>`${p.id}  ${p.genre} / ${p.category}  ${p.count} ${p.count===1?'file':'files'}  ${p.manifest}`);
  case 'search':return print(search(rest.join(' '),f),x=>`${x.id}  ${x.name}  ${x.format}  ${x.bytes} bytes  ${x.licenseId}\n  ${x.description}\n  ${x.url}`);
  case 'show':
  case 'fetch':{
