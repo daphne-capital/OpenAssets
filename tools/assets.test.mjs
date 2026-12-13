@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {mkdtemp,readFile,readdir,rm,writeFile} from 'node:fs/promises';
@@ -40,14 +41,15 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  assert.equal(index.repository,'https://github.com/daphne-capital/OpenAssets');
  assert.ok(instructions.includes(index.repository));
  for(const name of ['OpenGames','OpenVFX'])assert.ok(readme.includes('https://github.com/daphne-capital/'+name));
- const license=await text('LICENSE.txt');
+ const license=await text('LICENSE.txt'),notice=await text('NOTICE.txt');
  assert.deepEqual(Object.keys(index.licenses),['cc0-1.0']);
  const terms=index.licenses['cc0-1.0'];
  assert.equal(terms.spdx,'CC0-1.0');
  assert.equal(terms.attributionRequired,false);
  for(const right of ['personalUse','commercialUse','modification','standaloneRedistribution','standaloneResale'])assert.equal(terms[right],true);
- for(const doc of [license,readme,instructions])assert.ok(doc.includes('CC0 1.0 Universal'));
- assert.ok(license.includes(terms.legalcode));
+ for(const doc of [license,notice,readme,instructions])assert.ok(doc.includes('CC0 1.0 Universal'));
+ assert.ok(notice.includes(terms.legalcode));
+ assert.ok(readme.includes('](NOTICE.txt)')&&readme.includes('](tools/LICENSE)'));
  for(const pack of index.collections){
    const assets=all.filter(r=>r.id.startsWith(pack.id+'/'));
    assert.equal(assets.length,pack.count);

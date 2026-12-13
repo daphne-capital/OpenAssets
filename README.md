@@ -78,6 +78,6 @@ For web access, choose a collection in the [small index](https://antgames.ai/ass
 
 ## Licenses
 
-Ant Games dedicates every asset in this catalog to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can use, modify and redistribute the files, including commercially, without giving credit. See the [asset dedication](LICENSE.txt).
+Ant Games dedicates every asset in this catalog to the public domain under [CC0 1.0 Universal](LICENSE.txt). You can use, modify and redistribute the files, including commercially, without giving credit. See the [Ant Games dedication](NOTICE.txt) and [CC0 summary](https://creativecommons.org/publicdomain/zero/1.0/).
 
 The command-line tool keeps its [MIT license](tools/LICENSE).

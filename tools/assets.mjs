@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: MIT
 /** Search the local Ant Games catalog. The network is used only for explicit downloads. */
 import fs from 'node:fs/promises';
 import path from 'node:path';
