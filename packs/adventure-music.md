@@ -27,4 +27,4 @@ node tools/assets.mjs fetch adventure-music/canopy-trail --out my-game/assets
 | [Wide desert title](https://antgames.ai/assets/files/adventure-music/wide-desert-title.wav) | A slow, sparse desert theme with a low drone, soft plucked strings and bowed glass, for a title screen. | WAV · 0:50 · 9.6 MB | `adventure-music/wide-desert-title` |
 | [Wind canyon](https://antgames.ai/assets/files/adventure-music/wind-canyon.mp3) | An atmospheric score for crossing a desert canyon. | MP3 · 0:33 · 397 KB | `adventure-music/wind-canyon` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

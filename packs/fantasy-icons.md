@@ -74,4 +74,4 @@ node tools/assets.mjs fetch fantasy-icons/ruby-potion --out my-game/assets
 | [Wood-hilt knife](https://antgames.ai/assets/files/fantasy-icons/wood-hilt-knife.png) | A broad-bladed knife with a worn wooden handle and a metal collar, on a plain teal background for tool and dagger icons. | PNG · 640 × 640 · 530 KB | `fantasy-icons/wood-hilt-knife` |
 | [Wooden-shaft spear](https://antgames.ai/assets/files/fantasy-icons/wooden-shaft-spear.png) | A long wooden spear with a leaf-shaped steel head, on a plain teal background for polearm weapon icons. | PNG · 640 × 640 · 486 KB | `fantasy-icons/wooden-shaft-spear` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

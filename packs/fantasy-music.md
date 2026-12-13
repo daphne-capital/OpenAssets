@@ -19,4 +19,4 @@ node tools/assets.mjs fetch fantasy-music/castle-duel-battle --out my-game/asset
 | [Forge workshop rhythm](https://antgames.ai/assets/files/fantasy-music/forge-workshop-rhythm.mp3) | A three and a half minute workshop track with a bouncing rhythm, for crafting and building scenes. | MP3 · 3:33 · 3.4 MB | `fantasy-music/forge-workshop-rhythm` |
 | [Fortress fight theme](https://antgames.ai/assets/files/fantasy-music/fortress-fight-theme.mp3) | A three-minute fight track with a steady level and a swell in the middle, for castle battles. | MP3 · 3:01 · 2.9 MB | `fantasy-music/fortress-fight-theme` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

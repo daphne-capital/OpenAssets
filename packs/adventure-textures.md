@@ -22,4 +22,4 @@ node tools/assets.mjs fetch adventure-textures/dense-pine-canopy --out my-game/a
 | [Rust red earth](https://antgames.ai/assets/files/adventure-textures/rust-red-earth.png) | A rough orange-brown earth surface with dark pits and ridges, usable as a seamless ground texture. | PNG · 1536 × 1024 · 2.6 MB | `adventure-textures/rust-red-earth` |
 | [Snowy ridge rock](https://antgames.ai/assets/files/adventure-textures/snowy-ridge-rock.png) | A top-down view of pale snow over grey rocky ridges, usable as a seamless winter mountain ground texture. | PNG · 1536 × 1024 · 2.5 MB | `adventure-textures/snowy-ridge-rock` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

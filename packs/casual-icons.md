@@ -298,4 +298,4 @@ node tools/assets.mjs fetch casual-icons/red-roof-cottage --out my-game/assets
 | [Yellow sunflower](https://antgames.ai/assets/files/casual-icons/yellow-sunflower.png) | A bright yellow sunflower with a brown centre and two green leaves on a tall stem, cut out for garden, nature or summer icons. | PNG · 1199 × 1312 · 1.3 MB | `casual-icons/yellow-sunflower` |
 | [Yellow toy submarine](https://antgames.ai/assets/files/casual-icons/yellow-toy-submarine.png) | A chunky yellow toy submarine with round blue windows, a red stripe and a periscope, cut out for sea, ocean or toy icons. | PNG · 1536 × 1024 · 2.0 MB | `casual-icons/yellow-toy-submarine` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

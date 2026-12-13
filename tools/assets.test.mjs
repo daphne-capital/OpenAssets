@@ -40,11 +40,20 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  assert.equal(index.repository,'https://github.com/daphne-capital/OpenAssets');
  assert.ok(instructions.includes(index.repository));
  for(const name of ['OpenGames','OpenVFX'])assert.ok(readme.includes('https://github.com/daphne-capital/'+name));
- for(const t of Object.values(index.licenses))assert.ok((await text('LICENSE.txt')).includes(t.url));
+ const license=await text('LICENSE.txt');
+ assert.deepEqual(Object.keys(index.licenses),['cc0-1.0']);
+ const terms=index.licenses['cc0-1.0'];
+ assert.equal(terms.spdx,'CC0-1.0');
+ assert.equal(terms.attributionRequired,false);
+ for(const right of ['personalUse','commercialUse','modification','standaloneRedistribution','standaloneResale'])assert.equal(terms[right],true);
+ for(const doc of [license,readme,instructions])assert.ok(doc.includes('CC0 1.0 Universal'));
+ assert.ok(license.includes(terms.legalcode));
  for(const pack of index.collections){
    const assets=all.filter(r=>r.id.startsWith(pack.id+'/'));
    assert.equal(assets.length,pack.count);
    const guide=await text('packs/'+pack.id+'.md');
+   assert.deepEqual(pack.licenseIds,['cc0-1.0']);
+   assert.ok(guide.includes('[CC0 1.0 Universal](../LICENSE.txt)'));
    assert.ok(readme.includes('](packs/'+pack.id+'.md)'));
    assert.ok(instructions.includes(pack.manifest));
    assert.ok(guide.includes(pack.manifest));

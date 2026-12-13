@@ -30,4 +30,4 @@ node tools/assets.mjs fetch arcade-sounds/achievement --out my-game/assets
 | [Wave clear](https://antgames.ai/assets/files/arcade-sounds/wave-clear.wav) | Wave clear in stereo. One-shot arcade cue, 1.33 seconds. | WAV · 0:01 · 235 KB | `arcade-sounds/wave-clear` |
 | [Wave horn](https://antgames.ai/assets/files/arcade-sounds/wave-horn.wav) | Wave horn in stereo. One-shot arcade cue, 1.30 seconds. | WAV · 0:01 · 230 KB | `arcade-sounds/wave-horn` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

@@ -29,4 +29,4 @@ node tools/assets.mjs fetch casual-portraits/red-fox --out my-game/assets
 | [Thinking boy bust](https://antgames.ai/assets/files/casual-portraits/thinking-boy-bust.png) | A smiling brown-haired boy in blue dungarees resting a finger on his chin, a bust for dialogue boxes or character cards. | PNG · 1312 × 1199 · 1.4 MB | `casual-portraits/thinking-boy-bust` |
 | [Tiger cub](https://antgames.ai/assets/files/casual-portraits/tiger-cub.png) | A smiling tiger cub face with glossy eyes, soft shading and a transparent edge. | PNG · 1312 × 1199 · 2.6 MB | `casual-portraits/tiger-cub` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

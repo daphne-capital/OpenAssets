@@ -32,4 +32,4 @@ node tools/assets.mjs fetch sci-fi-music/arena-boss-battle --out my-game/assets
 | [Orbital shipyard horn](https://antgames.ai/assets/files/sci-fi-music/orbital-shipyard-horn.wav) | A slow, patient cinematic piece with a low brass horn, bowed steel strings and cold bells, for a shipyard in orbit. | WAV · 0:54 · 10.4 MB | `sci-fi-music/orbital-shipyard-horn` |
 | [Orbital workshop bells](https://antgames.ai/assets/files/sci-fi-music/orbital-workshop-bells.wav) | A calm, steady piece of cold bells over a plucked pattern and a hammer on steel, for a workshop in orbit. | WAV · 0:50 · 9.6 MB | `sci-fi-music/orbital-workshop-bells` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

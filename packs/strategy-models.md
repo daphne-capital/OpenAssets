@@ -19,4 +19,4 @@ node tools/assets.mjs fetch strategy-models/green-flask-lab-building --out my-ga
 | [Green flask lab building](https://antgames.ai/assets/files/strategy-models/green-flask-lab-building.glb) | A grey sci-fi lab building with a green glowing flask on top and glowing green panels, for base or science-station scenes. | GLB · 2,000 tris · 291 KB | `strategy-models/green-flask-lab-building` |
 | [Yellow power capacitor](https://antgames.ai/assets/files/strategy-models/yellow-power-capacitor.glb) | A squat grey and yellow sci-fi power capacitor block with glowing vents and red pipes, for base or factory props. | GLB · 1,860 tris · 259 KB | `strategy-models/yellow-power-capacitor` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

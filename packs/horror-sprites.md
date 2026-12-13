@@ -23,4 +23,4 @@ node tools/assets.mjs fetch horror-sprites/thorn-giant --out my-game/assets
 | [Swollen horror](https://antgames.ai/assets/files/horror-sprites/swollen-horror.webp) | A heavy, swollen creature with a mottled hide and clustered growths. | WEBP · 512 × 512 · 40 KB | `horror-sprites/swollen-horror` |
 | [Wandering undead](https://antgames.ai/assets/files/horror-sprites/wandering-undead.webp) | A gaunt undead figure in torn clothes with a lurching stance. | WEBP · 512 × 512 · 36 KB | `horror-sprites/wandering-undead` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

@@ -26,4 +26,4 @@ node tools/assets.mjs fetch sci-fi-sounds/boss-charge --out my-game/assets
 | [Shield up](https://antgames.ai/assets/files/sci-fi-sounds/shield-up.wav) | Shield up in stereo. Extended space cue, 2.33 seconds. | WAV · 0:02 · 447 KB | `sci-fi-sounds/shield-up` |
 | [Unlock](https://antgames.ai/assets/files/sci-fi-sounds/unlock.wav) | Unlock in stereo. Extended reward cue, 2.65 seconds. | WAV · 0:02 · 509 KB | `sci-fi-sounds/unlock` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

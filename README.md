@@ -1,8 +1,8 @@
 # OpenAssets
 
-Browse **1,242 free game assets in 40 packs** from [Ant Games](https://antgames.ai/assets/). Find 3D models, sprites, backgrounds, icons, portraits, textures, music and sound effects by genre and type.
+Browse **1,242 CC0 game assets in 40 packs** from [Ant Games](https://antgames.ai/assets/). Find 3D models, sprites, backgrounds, icons, portraits, textures, music and sound effects by genre and type.
 
-[Visual library](https://antgames.ai/assets/) · [Pack index](index.json) · [Full catalog](catalog.json) · [Agent guide](llms.txt) · [Asset license](LICENSE.txt)
+[Visual library](https://antgames.ai/assets/) · [Pack index](index.json) · [Full catalog](catalog.json) · [Agent guide](llms.txt) · [CC0 1.0](LICENSE.txt)
 
 <a href="packs/sci-fi-backgrounds.md"><img height="118" src="https://antgames.ai/assets/previews/sci-fi-backgrounds/ringed-planet.webp" alt="Ringed planet"></a>
 <a href="packs/fantasy-sprites.md"><img height="118" src="https://antgames.ai/assets/previews/fantasy-sprites/frost-stag.webp" alt="Frost stag"></a>
@@ -78,4 +78,6 @@ For web access, choose a collection in the [small index](https://antgames.ai/ass
 
 ## Licenses
 
-The [Ant Games asset license](LICENSE.txt) covers the media files. Each manifest records the license for every download. The [MIT license](tools/LICENSE) covers the command-line tool.
+Ant Games dedicates every asset in this catalog to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can use, modify and redistribute the files, including commercially, without giving credit. See the [asset dedication](LICENSE.txt).
+
+The command-line tool keeps its [MIT license](tools/LICENSE).

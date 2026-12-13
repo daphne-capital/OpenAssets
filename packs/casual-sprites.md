@@ -287,4 +287,4 @@ node tools/assets.mjs fetch casual-sprites/plush-elephant --out my-game/assets
 | [Yellow seahorse](https://antgames.ai/assets/files/casual-sprites/yellow-seahorse.png) | A glossy yellow seahorse with orange fins and a curled tail, cut out for ocean games or aquarium screens. | PNG · 1103 × 1426 · 1.4 MB | `casual-sprites/yellow-seahorse` |
 | [Yellow tracked robot](https://antgames.ai/assets/files/casual-sprites/yellow-tracked-robot.png) | A yellow tracked robot with a backpack and round headlights, cut out for robot or adventure games. | PNG · 1312 × 1199 · 1.9 MB | `casual-sprites/yellow-tracked-robot` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

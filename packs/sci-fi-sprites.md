@@ -140,4 +140,4 @@ node tools/assets.mjs fetch sci-fi-sprites/triple-barrel-gun-turret --out my-gam
 | [Yellow-tube core reactor](https://antgames.ai/assets/files/sci-fi-sprites/yellow-tube-core-reactor.png) | A tall glowing yellow reactor tube on a railed base with a side generator, cut out for sci-fi base-building games. | PNG · 1254 × 1254 · 1.9 MB | `sci-fi-sprites/yellow-tube-core-reactor` |
 | [Yellow-warhead launcher](https://antgames.ai/assets/files/sci-fi-sprites/yellow-warhead-launcher.png) | A grey launcher with a yellow and black striped warhead ready to fire, on an armoured base, for sci-fi defence games. | PNG · 1536 × 1024 · 2.3 MB | `sci-fi-sprites/yellow-warhead-launcher` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

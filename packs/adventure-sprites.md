@@ -20,4 +20,4 @@ node tools/assets.mjs fetch adventure-sprites/ivy-stone-arch --out my-game/asset
 | [Child climbing rock](https://antgames.ai/assets/files/adventure-sprites/child-climbing-rock.png) | A child in a red helmet climbing a grey rock with a rope, on a grassy base, cut out as an adventure or climbing prop. | PNG · 1254 × 1254 · 1.8 MB | `adventure-sprites/child-climbing-rock` |
 | [Mossy rock pile](https://antgames.ai/assets/files/adventure-sprites/mossy-rock-pile.png) | A pile of three rounded grey and tan rocks with patches of moss, cut out as a landscape or path prop. | PNG · 1536 × 1024 · 2.4 MB | `adventure-sprites/mossy-rock-pile` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

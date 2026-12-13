@@ -18,4 +18,4 @@ node tools/assets.mjs fetch simulation-sprites/rope-wrapped-mooring-post --out m
 | --- | --- | --- | --- |
 | [Rope wrapped mooring post](https://antgames.ai/assets/files/simulation-sprites/rope-wrapped-mooring-post.png) | A wooden mooring post with a coil of rope, cut out for harbour, dock or sailing scenes. | PNG · 1246 × 1262 · 1.5 MB | `simulation-sprites/rope-wrapped-mooring-post` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

@@ -19,4 +19,4 @@ node tools/assets.mjs fetch fantasy-portraits/hooded-knight-golden-blade --out m
 | [Hooded knight with golden blade](https://antgames.ai/assets/files/fantasy-portraits/hooded-knight-golden-blade.png) | A hooded armoured knight with a glowing gold visor holding a golden blade in an arena, for portraits and key art. | PNG · 1024 × 1024 · 1.6 MB | `fantasy-portraits/hooded-knight-golden-blade` |
 | [Masked duelist with golden blade](https://antgames.ai/assets/files/fantasy-portraits/masked-duelist-golden-blade.png) | A gold patterned mask over a dark high collar, with a glowing golden blade held low, for portraits and character art. | PNG · 1024 × 1024 · 1.6 MB | `fantasy-portraits/masked-duelist-golden-blade` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

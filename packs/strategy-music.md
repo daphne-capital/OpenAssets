@@ -17,4 +17,4 @@ node tools/assets.mjs fetch strategy-music/desert-battle-tension --out my-game/a
 | [Desert battle tension](https://antgames.ai/assets/files/strategy-music/desert-battle-tension.wav) | A tense cinematic battle track with frame drums, a low drone and plucked strings for desert fights. | WAV · 0:44 · 8.4 MB | `strategy-music/desert-battle-tension` |
 | [Naval duel drums](https://antgames.ai/assets/files/strategy-music/naval-duel-drums.wav) | Driving battle music for two warships, with pounding war drums, steel percussion and a heavy brass horn. | WAV · 0:40 · 7.7 MB | `strategy-music/naval-duel-drums` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

@@ -42,4 +42,4 @@ node tools/assets.mjs fetch adventure-icons/gold-pocket-compass --out my-game/as
 | [Wooden sailing ship](https://antgames.ai/assets/files/adventure-icons/wooden-sailing-ship.png) | A wooden two-masted ship with cream sails, a red flag and round blue portholes, cut out for sea, adventure or treasure icons. | PNG · 1312 × 1199 · 1.3 MB | `adventure-icons/wooden-sailing-ship` |
 | [Wooden ship's wheel](https://antgames.ai/assets/files/adventure-icons/wooden-ship-wheel.png) | A wooden ship's wheel with spokes, a red hub and brass studs, cut out for sea, sailing or adventure icons. | PNG · 1536 × 1024 · 2.2 MB | `adventure-icons/wooden-ship-wheel` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

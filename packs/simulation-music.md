@@ -23,4 +23,4 @@ node tools/assets.mjs fetch simulation-music/drafting-table-clarinet --out my-ga
 | [Quiet strain dread](https://antgames.ai/assets/files/simulation-music/quiet-strain-dread.wav) | A hushed, suspenseful piece of tremolo strings over a low drone and a sparse pizzicato pulse, for a bridge under strain. | WAV · 0:53 · 10.2 MB | `simulation-music/quiet-strain-dread` |
 | [The last crossing](https://antgames.ai/assets/files/simulation-music/the-last-crossing.mp3) | A warm orchestral finish for a successful construction project. | MP3 · 0:49 · 599 KB | `simulation-music/the-last-crossing` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

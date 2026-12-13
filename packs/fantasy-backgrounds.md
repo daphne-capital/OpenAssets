@@ -30,4 +30,4 @@ node tools/assets.mjs fetch fantasy-backgrounds/moonlit-keep --out my-game/asset
 | [Sunset sky band](https://antgames.ai/assets/files/fantasy-backgrounds/sunset-sky-band.png) | A wide purple and orange sunset sky with a low sun and a small pale moon, usable as a dusk backdrop for menus or levels. | PNG · 1774 × 887 · 1.7 MB | `fantasy-backgrounds/sunset-sky-band` |
 | [Winter pass](https://antgames.ai/assets/files/fantasy-backgrounds/winter-pass.png) | Pale winter sky above snow-covered crags and a clear mountain path. | PNG · 1774 × 887 · 2.2 MB | `fantasy-backgrounds/winter-pass` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

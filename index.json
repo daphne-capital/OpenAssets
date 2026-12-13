@@ -2,16 +2,18 @@
   "schemaVersion": 2,
   "count": 1242,
   "licenses": {
-    "antgames": {
-      "id": "antgames",
-      "name": "Ant Games asset license",
+    "cc0-1.0": {
+      "id": "cc0-1.0",
+      "name": "CC0 1.0 Universal",
+      "spdx": "CC0-1.0",
       "url": "https://antgames.ai/assets/license.txt",
+      "legalcode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
       "personalUse": true,
       "commercialUse": true,
       "modification": true,
       "attributionRequired": false,
-      "standaloneRedistribution": false,
-      "standaloneResale": false
+      "standaloneRedistribution": true,
+      "standaloneResale": true
     }
   },
   "library": "https://antgames.ai/assets/",
@@ -38,7 +40,7 @@
         "orbit-wing"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "webp",
@@ -61,7 +63,7 @@
         "laser-sword-arena"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -81,7 +83,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -101,7 +103,7 @@
         "laser-sword-arena"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "webp",
@@ -127,7 +129,7 @@
         "lantern-miles"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png",
@@ -150,7 +152,7 @@
         "relic-relay"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -173,7 +175,7 @@
         "warship-workshop"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -193,7 +195,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -214,7 +216,7 @@
         "heliograph"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "mp3",
@@ -237,7 +239,7 @@
         "scarecrow-smasher"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png",
@@ -258,7 +260,7 @@
         "warship-workshop"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -278,7 +280,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -301,7 +303,7 @@
         "apogee-keep"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "webp",
@@ -323,7 +325,7 @@
         "biofuel-bastion"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "webp"
@@ -344,7 +346,7 @@
         "orbit-wing"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png",
@@ -365,7 +367,7 @@
         "bridge-stress-test"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav",
@@ -388,7 +390,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav",
@@ -411,7 +413,7 @@
         "heliograph"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"
@@ -431,7 +433,7 @@
         "bridge-stress-test"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"
@@ -453,7 +455,7 @@
         "mulch-and-mortar"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"
@@ -473,7 +475,7 @@
         "star-against-the-dark"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"
@@ -496,7 +498,7 @@
         "orbit-wing"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png",
@@ -517,7 +519,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -537,7 +539,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -557,7 +559,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -577,7 +579,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -597,7 +599,7 @@
         "lantern-miles"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -617,7 +619,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -637,7 +639,7 @@
         "laser-sword-arena"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -657,7 +659,7 @@
         "laser-sword-arena"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -678,7 +680,7 @@
         "laser-sword-arena"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "webp",
@@ -699,7 +701,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -719,7 +721,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -739,7 +741,7 @@
         "wondersky-school"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "png"
@@ -759,7 +761,7 @@
         "apogee-keep"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "glb"
@@ -779,7 +781,7 @@
         "warship-workshop"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "jpg"
@@ -801,7 +803,7 @@
         "warship-workshop"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "mp3",
@@ -822,7 +824,7 @@
         "apogee-keep"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "mp3"
@@ -843,7 +845,7 @@
         "warship-workshop"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"
@@ -863,7 +865,7 @@
         "scentwright"
       ],
       "licenseIds": [
-        "antgames"
+        "cc0-1.0"
       ],
       "formats": [
         "wav"

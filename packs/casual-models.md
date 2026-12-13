@@ -128,4 +128,4 @@ node tools/assets.mjs fetch casual-models/fox --out my-game/assets
 | [Yellow sunflower](https://antgames.ai/assets/files/casual-models/yellow-sunflower.glb) | A tall yellow sunflower with a brown seed centre and green leaves, for garden, farm and summer scenes. | GLB · 4,000 tris · 204 KB | `casual-models/yellow-sunflower` |
 | [Zebra](https://antgames.ai/assets/files/casual-models/zebra.glb) | Plains zebra toy figure. | GLB · 15,000 tris · 251 KB | `casual-models/zebra` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

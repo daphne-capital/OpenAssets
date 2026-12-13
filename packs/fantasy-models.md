@@ -21,4 +21,4 @@ node tools/assets.mjs fetch fantasy-models/crowned-gold-knight --out my-game/ass
 | [Banded stone column](https://antgames.ai/assets/files/fantasy-models/banded-stone-column.glb) | A tall grey stone column with teal stripes and carved bands at top and bottom, for ruins, temples or sci-fi halls. | GLB · 8,000 tris · 1.5 MB | `fantasy-models/banded-stone-column` |
 | [Teal sash knight](https://antgames.ai/assets/files/fantasy-models/teal-sash-knight.glb) | A full-body silver armoured knight with a teal crest and teal sash streamers, for fantasy hero or guard roles. | GLB · 14,000 tris · 2.2 MB | `fantasy-models/teal-sash-knight` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

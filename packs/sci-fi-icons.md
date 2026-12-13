@@ -45,4 +45,4 @@ node tools/assets.mjs fetch sci-fi-icons/crystal-pendant --out my-game/assets
 | [Twin barrel corsair cannon](https://antgames.ai/assets/files/sci-fi-icons/twin-barrel-corsair-cannon.webp) | A grey corsair cannon with two long barrels from a rotating dome on a hazard-lit base, cut out for weapon menus. | WEBP · 512 × 512 · 30 KB | `sci-fi-icons/twin-barrel-corsair-cannon` |
 | [Twin tipped staff](https://antgames.ai/assets/files/sci-fi-icons/twin-tipped-staff.png) | A slim dark staff with gold bands and winged tips, cut out on transparency for weapon icons and pickups. | PNG · 1376 × 768 · 119 KB | `sci-fi-icons/twin-tipped-staff` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

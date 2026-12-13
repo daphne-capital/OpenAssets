@@ -25,4 +25,4 @@ node tools/assets.mjs fetch adventure-models/brass-lantern-post --out my-game/as
 | [Wooden bridge tile](https://antgames.ai/assets/files/adventure-models/wooden-bridge-tile.glb) | A square wooden tile with a small railed bridge over blue water, for river, park and map building scenes. | GLB · 3,764 tris · 121 KB | `adventure-models/wooden-bridge-tile` |
 | [Wooden log](https://antgames.ai/assets/files/adventure-models/wooden-log.glb) | A textured wooden log with bark, a cut end and knots, for forest, camp or survival scenes. | GLB · 20,284 tris · 19.2 MB | `adventure-models/wooden-log` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

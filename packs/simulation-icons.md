@@ -22,4 +22,4 @@ node tools/assets.mjs fetch simulation-icons/yellow-school-bus --out my-game/ass
 | [Red toy car](https://antgames.ai/assets/files/simulation-icons/red-toy-car.png) | A cheerful red toy car with big round headlights and brown wheels, cut out as a town or racing vehicle icon. | PNG · 1536 × 1024 · 2.2 MB | `simulation-icons/red-toy-car` |
 | [Wooden water trough](https://antgames.ai/assets/files/simulation-icons/wooden-water-trough.png) | A rustic wooden trough with iron bands filled with clear blue water, cut out for farm, animal or garden icons. | PNG · 1536 × 1024 · 2.1 MB | `simulation-icons/wooden-water-trough` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

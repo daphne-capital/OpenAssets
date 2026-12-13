@@ -19,4 +19,4 @@ node tools/assets.mjs fetch sci-fi-ui/dark-bevel-header-panel --out my-game/asse
 | [Dark bevelled header panel](https://antgames.ai/assets/files/sci-fi-ui/dark-bevel-header-panel.jpg) | A dark rectangular panel with a bevelled edge and corner studs, usable as a clean UI header frame without text. | JPG · 1344 × 756 · 390 KB | `sci-fi-ui/dark-bevel-header-panel` |
 | [Gold bevelled button plate](https://antgames.ai/assets/files/sci-fi-ui/gold-bevel-button-plate.jpg) | A brushed gold rectangular plate with a dark bevelled frame, usable as a clean UI button background without text. | JPG · 1344 × 756 · 531 KB | `sci-fi-ui/gold-bevel-button-plate` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

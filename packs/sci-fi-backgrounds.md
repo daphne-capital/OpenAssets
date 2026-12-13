@@ -59,4 +59,4 @@ node tools/assets.mjs fetch sci-fi-backgrounds/ringed-planet --out my-game/asset
 | [Teal filament nebula](https://antgames.ai/assets/files/sci-fi-backgrounds/teal-filament-nebula.png) | Teal and pink filament nebula wrapped around a dark core on a black sky, for space backdrops and title screens. | PNG · 1672 × 941 · 2.1 MB | `sci-fi-backgrounds/teal-filament-nebula` |
 | [Violet giant](https://antgames.ai/assets/files/sci-fi-backgrounds/violet-giant.png) | A violet planet and two crescent moons against black space. | PNG · 3840 × 2160 · 4.3 MB | `sci-fi-backgrounds/violet-giant` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

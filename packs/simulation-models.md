@@ -23,4 +23,4 @@ node tools/assets.mjs fetch simulation-models/glass-dome-greenhouse --out my-gam
 | [Wooden fence section](https://antgames.ai/assets/files/simulation-models/wooden-fence-section.glb) | A wooden fence section with rounded posts and rails, ready to border farms, gardens or town scenes. | GLB · 34,375 tris · 18.1 MB | `simulation-models/wooden-fence-section` |
 | [Wooden garden bed with soil](https://antgames.ai/assets/files/simulation-models/wooden-garden-bed-soil.glb) | A low wooden raised bed filled with brown soil, for farm, garden and planting scenes. | GLB · 384 tris · 67 KB | `simulation-models/wooden-garden-bed-soil` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

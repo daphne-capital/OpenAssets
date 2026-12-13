@@ -28,4 +28,4 @@ node tools/assets.mjs fetch sci-fi-portraits/teal-mystic --out my-game/assets
 | [Twin blade rain duelist](https://antgames.ai/assets/files/sci-fi-portraits/twin-blade-rain-duelist.jpg) | A silver armoured fighter crossing two glowing blue blades in the rain, for character select cards and fight art. | JPG · 896 × 1200 · 336 KB | `sci-fi-portraits/twin-blade-rain-duelist` |
 | [Violet sentinel](https://antgames.ai/assets/files/sci-fi-portraits/violet-sentinel.webp) | A front-facing bronze helmet with an amber slit against violet lightning. | WEBP · 1024 × 1024 · 245 KB | `sci-fi-portraits/violet-sentinel` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

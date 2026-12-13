@@ -30,4 +30,4 @@ node tools/assets.mjs fetch casual-music/calm-marimba-day --out my-game/assets
 | [Storybook overture](https://antgames.ai/assets/files/casual-music/storybook-overture.mp3) | A playful opening theme for a miniature world. | MP3 · 1:00 · 723 KB | `casual-music/storybook-overture` |
 | [Sunshine rhythm](https://antgames.ai/assets/files/casual-music/sunshine-rhythm.mp3) | A sunny calypso rhythm for counting and matching games. | MP3 · 1:10 · 843 KB | `casual-music/sunshine-rhythm` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

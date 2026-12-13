@@ -15,8 +15,8 @@ node tools/assets.mjs fetch <pack/item> [...] --out <directory> [--json]
 Search filters include --format glb, --max-kb 500, --max-triangles 20000,
 --min-width 1024, --transparent, --no-draco, --max-seconds 2.
 Run packs to see available genre and type pairs. Search works offline.
-For download terms see LICENSE.txt and each record's license URL.
-https://github.com/daphne-capital/OpenAssets`;
+All catalog assets are CC0 1.0 Universal. See LICENSE.txt or
+https://github.com/daphne-capital/OpenAssets/blob/main/LICENSE.txt`;
 const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const match=(a,b)=>norm(a).replaceAll(' ','')===norm(b).replaceAll(' ','');
 function parse(argv){
@@ -66,7 +66,8 @@ async function getFile(row,dir){
  if(!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(row.id)||!/^(glb|png|webp|jpg|mp3|wav|ogg|hdr)$/.test(row.format)||
     url!=='https://antgames.ai/assets/files/'+row.id+'.'+row.format)throw Error('Invalid asset address');
  const dest=path.resolve(dir,row.id.split('/')[0]+'--'+path.basename(url));
- const details={id:row.id,path:dest,bytes:size,sha256:expected,licenseId:row.licenseId,license:row.license};
+ const terms=catalog.licenses[row.licenseId];
+ const details={id:row.id,path:dest,bytes:size,sha256:expected,licenseId:row.licenseId,license:row.license,licenseName:terms.name,legalcode:terms.legalcode};
  let data;
  try{data=await fs.readFile(dest)}catch(e){if(e.code!=='ENOENT')throw e}
  if(data){
@@ -100,7 +101,7 @@ export async function main([cmd,...args]){
    if(!f.out)throw Error('Provide --out <directory>');
    const results=[];
    for(const row of rows)results.push(await getFile(row,f.out));
-   return print(results,x=>`${x.status} ${x.path}\n  ${x.licenseId} ${x.license}`);
+   return print(results,x=>`${x.status} ${x.path}\n  ${x.licenseName} ${x.legalcode}`);
  }
  default:throw Error('Unknown command. Try node tools/assets.mjs --help');
  }

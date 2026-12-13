@@ -37,4 +37,4 @@ node tools/assets.mjs fetch sci-fi-models/night-runner --out my-game/assets
 | [Sci-fi blast door](https://antgames.ai/assets/files/sci-fi-models/sci-fi-blast-door.glb) | A grey stone-and-steel sci-fi doorway with a glowing blue door panel and bolted frame, for base or vault scenes. | GLB · 7,998 tris · 2.9 MB | `sci-fi-models/sci-fi-blast-door` |
 | [Twin sun shuttle](https://antgames.ai/assets/files/sci-fi-models/twin-sun-shuttle.glb) | A long spacecraft with two large glowing orange engine bells. | GLB · 62,120 tris · 3.5 MB | `sci-fi-models/twin-sun-shuttle` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

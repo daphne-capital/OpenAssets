@@ -63,4 +63,4 @@ node tools/assets.mjs fetch fantasy-sprites/frost-stag --out my-game/assets
 | [Willow spirit](https://antgames.ai/assets/files/fantasy-sprites/willow-spirit.png) | A stooped forest spirit draped in hanging moss. | PNG · 1254 × 1254 · 2.2 MB | `fantasy-sprites/willow-spirit` |
 | [Windblown shade](https://antgames.ai/assets/files/fantasy-sprites/windblown-shade.png) | A masked spirit with purple robes streaming behind it. | PNG · 1536 × 1024 · 1.8 MB | `fantasy-sprites/windblown-shade` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

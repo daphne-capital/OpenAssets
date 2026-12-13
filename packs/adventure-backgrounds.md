@@ -31,4 +31,4 @@ node tools/assets.mjs fetch adventure-backgrounds/harvest-moon --out my-game/ass
 | [Underwater anchor scene](https://antgames.ai/assets/files/adventure-backgrounds/underwater-anchor-scene.png) | A sunlit seabed scene with a blue anchor, coral, seaweed and shells, used as a background for sea or adventure games. | PNG · 1254 × 1254 · 2.3 MB | `adventure-backgrounds/underwater-anchor-scene` |
 | [Waterfall cistern inlets](https://antgames.ai/assets/files/adventure-backgrounds/waterfall-cistern-inlets.png) | A dark stone hall with arched inlets, falling water and light beams over a wet floor, for underground backdrops. | PNG · 2172 × 724 · 2.7 MB | `adventure-backgrounds/waterfall-cistern-inlets` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

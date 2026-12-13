@@ -32,4 +32,4 @@ node tools/assets.mjs fetch sci-fi-textures/cyclone-giant --out my-game/assets
 | [Solar granules](https://antgames.ai/assets/files/sci-fi-textures/solar-granules.webp) | Bright yellow and orange plasma across the surface of a star in a planetary surface map. | WEBP · 2048 × 1024 · 782 KB | `sci-fi-textures/solar-granules` |
 | [Swirling clouds](https://antgames.ai/assets/files/sci-fi-textures/swirling-clouds.webp) | Monochrome rolling cloud patterns for an atmospheric overlay in a planetary surface map. | WEBP · 2048 × 1024 · 417 KB | `sci-fi-textures/swirling-clouds` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

@@ -1,7 +1,7 @@
 {
   "name": "openassets",
   "private": true,
-  "description": "Search Ant Games art, 3D models and audio offline and fetch individual files with SHA-256 verification.",
+  "description": "Search CC0 game art, 3D models and audio offline and fetch individual files with SHA-256 verification.",
   "type": "module",
   "homepage": "https://antgames.ai/assets/",
   "repository": "https://github.com/daphne-capital/OpenAssets.git",

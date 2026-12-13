@@ -30,4 +30,4 @@ node tools/assets.mjs fetch adventure-sounds/bird-wing --out my-game/assets
 | [Water trickle](https://antgames.ai/assets/files/adventure-sounds/water-trickle.wav) | Water trickle in stereo. Short adventure cue, 0.64 seconds. | WAV · 0:00 · 122 KB | `adventure-sounds/water-trickle` |
 | [Wizard chime](https://antgames.ai/assets/files/adventure-sounds/wizard-chime.wav) | Wizard chime in stereo. One-shot adventure cue, 1.14 seconds. | WAV · 0:01 · 219 KB | `adventure-sounds/wizard-chime` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)

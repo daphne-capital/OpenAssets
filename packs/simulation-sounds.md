@@ -29,4 +29,4 @@ node tools/assets.mjs fetch simulation-sounds/avalanche --out my-game/assets
 | [Splash small](https://antgames.ai/assets/files/simulation-sounds/splash-small.wav) | Splash small in stereo. Short simulation cue, 0.85 seconds. | WAV · 0:00 · 164 KB | `simulation-sounds/splash-small` |
 | [Whistle chime](https://antgames.ai/assets/files/simulation-sounds/whistle-chime.wav) | Whistle chime in stereo. One-shot simulation cue, 1.18 seconds. | WAV · 0:01 · 227 KB | `simulation-sounds/whistle-chime` |
 
-[Asset license](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
+[CC0 1.0 Universal](../LICENSE.txt) · [Search and download help](../README.md#search-and-download)
