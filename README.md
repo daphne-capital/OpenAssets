@@ -13,7 +13,7 @@ Browse **1,242 CC0 game assets in 40 packs** from [Ant Games](https://openassets
 With Node.js 22 or newer you can search offline. Cloning gets you the catalog, guides and command-line tool. Only `fetch` downloads media from Ant Games. No package installation or API key is required.
 
 ```sh
-git clone https://github.com/daphne-capital/OpenAssets.git
+git clone https://github.com/open-era/OpenAssets.git
 cd OpenAssets
 node tools/assets.mjs packs --genre fantasy --json
 node tools/assets.mjs search fox --genre casual --type model --max-triangles 20000 --limit 3 --json
@@ -28,8 +28,8 @@ For web access, choose a collection in the [small index](https://openassets.antg
 
 ## Companion projects
 
-- [OpenGames](https://opengames.antgames.ai/) is the 2D and 3D browser game engine. [Get the engine on GitHub](https://github.com/daphne-capital/OpenGames). With both repositories side by side, run `node tools/assets.mjs fetch casual-models/fox --out games/<slug>/assets` from OpenGames. Replace `<slug>` with your game folder name.
-- [OpenVFX](https://openvfx.antgames.ai/) is a Rust visual effects project. [Browse the effects catalog on GitHub](https://github.com/daphne-capital/OpenVFX).
+- [OpenGames](https://opengames.antgames.ai/) is the 2D and 3D browser game engine. [Get the engine on GitHub](https://github.com/open-era/OpenGames). With both repositories side by side, run `node tools/assets.mjs fetch casual-models/fox --out games/<slug>/assets` from OpenGames. Replace `<slug>` with your game folder name.
+- [OpenVFX](https://openvfx.ai/) provides reusable TypeScript visual effects for browser games. [Browse the effects catalog on GitHub](https://github.com/open-era/OpenVFX).
 
 ## Browse by genre and type
 

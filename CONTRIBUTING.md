@@ -1,22 +1,21 @@
 # Contributing to OpenAssets
 
-Every asset here is CC0 1.0: you can use it anywhere, commercially too, without credit.
+OpenAssets maintains the public catalog, pack guides and command-line tool for [Ant Games](https://antgames.ai/) art, 3D models and audio. You can work on OpenAssets with just this checkout and Node.js 22 or newer.
 
-## Ways to help
+## Catalog issues and requests
 
-- **Report a problem.** Open an issue for a broken download, a wrong digest, a mislabelled file or a missing preview. Name the asset id, for example `casual-models/fox`.
-- **Ask for an asset.** Open an issue describing what your game needs: genre, type (model, sprite, music, sound) and style.
-- **Improve the tool.** Fixes to `tools/assets.mjs` are welcome. Run `npm test` before you open a pull request. The tool is MIT licensed.
-- **Show what you made.** Open an issue with a link to your game, and I may feature it.
+[Open an issue](https://github.com/open-era/OpenAssets/issues/new) to report a broken download, checksum mismatch, missing preview or incorrect label. Include the full asset ID, such as `casual-models/fox`. For asset requests, describe the genre, type and style you need. You can also share a link to a game you made with OpenAssets.
 
-## Credit (optional)
+The [visual library](https://openassets.antgames.ai/) publishes `catalog.json`, `index.json`, `packs/`, `README.md`, `llms.txt` and `NOTICE.txt` together. Report corrections in an issue so the next export includes them. Hand edits to these files get overwritten.
 
-Credit isn't required. If you'd like to add it, this badge links players back to the library:
+## CLI changes
 
-[![Assets from OpenAssets](https://img.shields.io/badge/Assets-OpenAssets%20CC0-22c55e.svg)](https://github.com/daphne-capital/OpenAssets)
+The [CLI](tools/assets.mjs) is [MIT licensed](tools/LICENSE). Include tests for changes and run `npm test` offline before opening a pull request. Keep downloaded media, game code, effects runtimes and website source outside this repository.
+
+## Optional credit
+
+The assets are [CC0 1.0 Universal](LICENSE.txt). Credit is optional, including for commercial use. To link back to OpenAssets, copy this badge into your project's README.
 
 ```markdown
-[![Assets from OpenAssets](https://img.shields.io/badge/Assets-OpenAssets%20CC0-22c55e.svg)](https://github.com/daphne-capital/OpenAssets)
+[![Assets from OpenAssets](https://img.shields.io/badge/Assets-OpenAssets%20CC0-22c55e.svg)](https://github.com/open-era/OpenAssets)
 ```
-
-`README.md`, `catalog.json`, `index.json`, `llms.txt` and `packs/` are generated from the Ant Games library, so pull requests that edit them by hand can't be merged. Open an issue instead.

@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 // SPDX-License-Identifier: MIT
-/** Search the local Ant Games catalog. The network is used only for explicit downloads. */
+/** Search the local OpenAssets catalog. Only fetch needs the network. */
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 const catalog=JSON.parse(await fs.readFile(new URL('../catalog.json',import.meta.url),'utf8'));
-const help=`OpenAssets · Ant Games art, models and audio
+const help=`OpenAssets · CC0 game art, 3D models and audio from Ant Games
+${catalog.library}
 
 node tools/assets.mjs packs [--genre fantasy] [--type sprite] [--json]
 node tools/assets.mjs search [words] [--genre sci-fi] [--type model] [--limit 10] [--json]
@@ -17,7 +18,7 @@ Search filters include --format glb, --max-kb 500, --max-triangles 20000,
 --min-width 1024, --transparent, --no-draco, --max-seconds 2.
 Run packs to see available genre and type pairs. Search works offline.
 All catalog assets are CC0 1.0 Universal. See LICENSE.txt or
-https://github.com/daphne-capital/OpenAssets/blob/main/LICENSE.txt`;
+${catalog.repository}/blob/main/LICENSE.txt`;
 const norm=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
 const match=(a,b)=>norm(a).replaceAll(' ','')===norm(b).replaceAll(' ','');
 function parse(argv){

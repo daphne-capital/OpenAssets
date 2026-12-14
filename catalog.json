@@ -8,7 +8,7 @@
       "spdx": "CC0-1.0",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "legalcode": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
-      "notice": "https://github.com/daphne-capital/OpenAssets/blob/main/NOTICE.txt",
+      "notice": "https://github.com/open-era/OpenAssets/blob/main/NOTICE.txt",
       "personalUse": true,
       "commercialUse": true,
       "modification": true,
@@ -20,7 +20,7 @@
   "library": "https://openassets.antgames.ai/",
   "catalog": "https://openassets.antgames.ai/catalog.json",
   "instructions": "https://openassets.antgames.ai/llms.txt",
-  "repository": "https://github.com/daphne-capital/OpenAssets",
+  "repository": "https://github.com/open-era/OpenAssets",
   "collections": [
     {
       "id": "sci-fi-backgrounds",

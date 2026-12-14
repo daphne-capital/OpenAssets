@@ -38,14 +38,20 @@ test('each catalog entry belongs to one linked pack with a license and checksum'
  assert.equal(index.library,base);
  assert.equal(index.catalog,base+'catalog.json');
  assert.equal(index.instructions,base+'llms.txt');
- assert.equal(JSON.parse(await text('package.json')).homepage,base);
+ const pkg=JSON.parse(await text('package.json'));
+ assert.equal(pkg.homepage,base);
+ assert.equal(pkg.repository,index.repository+'.git');
  assert.equal(index.count,all.length);
  assert.equal(new Set(all.map(r=>r.id)).size,index.count);
  assert.equal(index.collections.reduce((n,p)=>n+p.count,0),index.count);
  assert.deepEqual((await readdir(new URL('packs/',root))).sort(),index.collections.map(p=>p.id+'.md').sort());
- assert.equal(index.repository,'https://github.com/daphne-capital/OpenAssets');
- assert.ok(instructions.includes(index.repository));
- for(const name of ['OpenGames','OpenVFX'])assert.ok(readme.includes('https://github.com/daphne-capital/'+name));
+ assert.equal(index.repository,'https://github.com/open-era/OpenAssets');
+ for(const doc of [readme,instructions])assert.ok(doc.includes('git clone '+pkg.repository));
+ assert.ok((await text('CONTRIBUTING.md')).includes(']('+index.repository+')'));
+ for(const [name,site] of Object.entries({OpenGames:'https://opengames.antgames.ai/',OpenVFX:'https://openvfx.ai/'})){
+   assert.ok(readme.includes('['+name+']('+site+')'));
+   for(const doc of [readme,instructions])assert.ok(doc.includes('https://github.com/open-era/'+name));
+ }
  const license=await text('LICENSE.txt'),notice=await text('NOTICE.txt');
  assert.deepEqual(Object.keys(index.licenses),['cc0-1.0']);
  const terms=index.licenses['cc0-1.0'];
